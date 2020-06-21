@@ -4,7 +4,7 @@
 
 **Spécificité du projet**
 + [[Langages et technologies]]
-+ [[Sécurité]]
++ [[Sécurité (NOT DONE YET!)]]
 + [[Fonctionnalités]]
 	+ [[La messagerie électronique]]
 	+ [[Espace]]
