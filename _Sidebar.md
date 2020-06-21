@@ -7,6 +7,6 @@
 + [[Sécurité]]
 + [[Fonctionnalités]]
 	+ [[La messagerie électronique]]
-	+ [[Espace
+	+ [[Espace]]
 
 **[[Conclusion]]**
