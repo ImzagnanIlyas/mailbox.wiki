@@ -25,13 +25,13 @@
 
 * Les mot de passe sont haché (hachage) par le mécanisme ou le type **Bcrypt**. Par exemple :
 
-` 'azerty0000' ` ce mot de passe est stocké sous cette forme : ` '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi' `
+` 'azerty0000' ` ce mot de passe est stocké sous cette forme : ` '$2y$10$gxbotqJ/m5MikercuMGBf.GpcqLDXBOpmLiIkpdHmSTesPdl/s4hm'`
 
 * Le contenu des e-mails est crypté par la **AES** (Advanced Encryption Standard | norme de chiffrement avancé). Par exemple : 
 
 ` 'Bonjour ou bonsoir tout le monde,
-Je porte à votre connaissance que la date limite de dépôt des rapports de stage est le 20 juin 2020 à 12h. Les soutenances seront programmées à distance à partir du 24 juin 2020. ' ` 
+Je porte à votre connaissance que la date limite de dépôt des rapports de stage est le 20 juin 2020 à 12h. Les soutenances seront programmées à distance à partir du 24 juin 2020.' ` 
 
 ce message est stocké sous cette forme :
 
-`'eyJpdiI6ImppY0tvUUJYRUV4cjVPNFk2dkhuSFE9PSIsInZhbHVlIjoiV1BCQkpBMm1laUVYZDJpRnV5Y09qUT09IiwibWFjIjoiMDFkMjljMTJjODYxZjc2NDJhOWE2NmM3NjA0MDQyNzFjMDE2NGFkZmE0N2ZiYWRiZjM2YmM5ZTM0MWY5MjkxOSJ9'`
+`'eyJpdiI6Ild1eDBNTis2eVNJakFzb1B2V3FlQkE9PSIsInZhbHVlIjoiaFlxT2xaVitSSnVHRjVMc1RwdUNWdERZa1loWElmMkxGUHEyZWpkRExMSjdhb3RHUUZxajdzak11UGZ4bE9tNmszWXltZTdVOXgrT3hxOXdtOE5TSlhsODRPMjQxRWpoTjV1M3lDNlZ3c25SMXA1d0RMYzFCTWhJbUhGdDE2VTErZlJUOHk2Z25LY0JFQTBzVDZCREE4UEM1Q2Zsb3RXMU5zRWxCR1VBKzNRdmZNcTVXN0VDeGJyOVR5MHc0YnZoNDQwM2VMVUNRR1ByRUNEMUxrcGpYSVZvS1FYYWtleU5WZktrOGxkU0dlMEpueTdtMmJRZzBQODkzZ3l4N25RYjdTbFowcGd5M2NBR0tiTmZvM2JZcnhRK2tTRHNQRGt2RWhkWjcyQUMwZ1JLOUlCeWxocG1Cc0V0RzB5V0FOQ0UiLCJtYWMiOiIxNGJhYWE0NDFjMzg2YjRjNGEwMjg1ZDZlYjM1ZjdlYjFhMTBiOTkyOWE3ZDNkOGM2YWI3NjEwNDFmZjRlYjE1In0='`
