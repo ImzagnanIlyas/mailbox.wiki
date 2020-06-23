@@ -2,7 +2,6 @@
 
 1. <a href="#Auth"> Authentification </a>
 2. <a href="#Cryptage"> Cryptage des données</a>
-3. <a href="#url"> L'URL </a>
 
 <a name="Auth" />
 
