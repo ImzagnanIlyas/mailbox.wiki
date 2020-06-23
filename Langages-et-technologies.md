@@ -42,6 +42,8 @@
 
 ## Frameworks
 
+[![Laravel-Vue-JS.png](https://i.postimg.cc/0N1fkQCQ/Laravel-Vue-JS.png)](https://postimg.cc/cvTYTd2y)
+
 * **Bootstrap framework:** une collection d'outils utile à la création du design de sites et d'applications web. C'est un ensemble qui contient des codes HTML et CSS, des formulaires, boutons, outils de navigation et autres éléments interactifs, ainsi que des extensions JavaScript en option.
 
 * **Laravel:** un framework web open-source écrit en PHP respectant le principe modèle-vue- contrôleur et entièrement développé en programmation orientée objet. Laravel est distribué sous licence MIT, avec ses sources hébergées sur GitHub.
