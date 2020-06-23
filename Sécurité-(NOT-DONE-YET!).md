@@ -23,18 +23,15 @@
 
 ## Cryptage des données
 
-Certaines des données enregistrées dans la base de données comme les mots de passe sont cryptés par le mécanisme de cryptage de Laravel. Par exemple le mot de passe ci-dessous : 
+* Les mot de passe sont haché (hachage) par le mécanisme ou le type **Bcrypt**. Par exemple :
 
-`http://MILAFI.test/medecin/consultation/informations/17`
+` 'azerty0000' ` ce mot de passe est stocké sous cette forme : ` '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi' `
 
-Est stockés comme suit:
+* Le contenu des e-mails est crypté par la **AES** (Advanced Encryption Standard | norme de chiffrement avancé). Par exemple : 
 
-`http://MILAFI.test/medecin/consultation/informations/eyJpdiI6IkxKRXZtS0Z2Y1wvelhJMlB4UjJoOENRPT0iLCJ2YWx1ZSI6IjFZYUpTeVQ2TFdHNkt4ZGpHUFlVWkE9PSIsIm1hYyI6ImM2MzEwYTU4NzQxOWE2N2M4MTJmNDQ0MGI3Zjc4MTUyMmE4MzY2NWVjZjZlNzBhNzE5NWU0ZGUxY2Q5Yzc2MDgifQ==`
+` 'Bonjour ou bonsoir tout le monde,
+Je porte à votre connaissance que la date limite de dépôt des rapports de stage est le 20 juin 2020 à 12h. Les soutenances seront programmées à distance à partir du 24 juin 2020. ' ` 
 
----
+ce message est stocké sous cette forme :
 
-<a name="url" />
-
-## L'URL
-
-Les données qui sont passés par les contrôleurs de la messagerie électronique ne sont pas affichés dans les URLs (Uniform Resource Locator). Pareil pour l'espace administrateur mais la seule différence est que nous avons adopté la technologie SPA (Single Page Application) <br>
+`'eyJpdiI6ImppY0tvUUJYRUV4cjVPNFk2dkhuSFE9PSIsInZhbHVlIjoiV1BCQkpBMm1laUVYZDJpRnV5Y09qUT09IiwibWFjIjoiMDFkMjljMTJjODYxZjc2NDJhOWE2NmM3NjA0MDQyNzFjMDE2NGFkZmE0N2ZiYWRiZjM2YmM5ZTM0MWY5MjkxOSJ9'`
