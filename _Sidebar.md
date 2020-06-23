@@ -4,7 +4,7 @@
 
 + [[Exigences]]
 + [[Langages et technologies]]
-+ [[Sécurité (NOT DONE YET!)]]
++ [[Sécurité]]
 
 **[[Conception du projet]]**
 
