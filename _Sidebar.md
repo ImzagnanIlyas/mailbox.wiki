@@ -4,8 +4,7 @@
 
 **Spécificité du projet**
 
-+ [[Exigences fonctionnelles]]
-+ [[Exigences non-fonctionnelles]]
++ [[Exigences]]
 + [[Langages et technologies]]
 + [[Sécurité (NOT DONE YET!)]]
 
