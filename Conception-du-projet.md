@@ -6,11 +6,11 @@
 
 <a name="pkg" />
 
-## Diagramme de packages 
+## Diagramme de cas d'utilisation 
 
 Le diagramme de cas d’utilisation représente la structure des grandes fonctionnalités nécessaires aux utilisateurs du système.
 
-![Diagramme de packages](https://i.postimg.cc/x8HKGdzJ/Use-Case-Diagram2.png)
+![Diagramme de cas d'utilisation ](https://i.postimg.cc/x8HKGdzJ/Use-Case-Diagram2.png)
 
 <a name="erd" />
 
