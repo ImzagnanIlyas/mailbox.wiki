@@ -13,7 +13,7 @@
 [![image.png](https://i.postimg.cc/QtJyvwhg/image.png)](https://i.postimg.cc/QtJyvwhg/image.png)
 
 
-+ Accéder à l'espace Administrateur: **L'application dispose d'un système qui vérifie si l'utilisateur est un administrateur ou un modérateur**, si c'est le cas, le système affiche une petite section pour accéder à cet espace, seuls les utilisateur qui ont "administrateur" ou "modérateur" comme rôle ont le droit d’accéder à cet espace. si un salarié tente de s’authentifier dans cet espace, **un message d’erreur s’affiche** :
++ Accéder à l'espace Administrateur: **L'application dispose d'un système qui vérifie si l'utilisateur est un administrateur ou un modérateur**, si c'est le cas, le système affiche une petite section pour accéder à cet espace, seuls les utilisateurs qui ont "administrateur" ou "modérateur" comme rôle ont le droit d’accéder à cet espace. si un salarié tente de s’authentifier dans cet espace, **un message d’erreur s’affiche**:
 
 [![image.png](https://i.postimg.cc/wvq2Pk2n/image.png)](https://postimg.cc/p9SK5zgB)
 
