@@ -16,7 +16,7 @@ Un courrier électronique est un message écrit envoyé électroniquement via un
 
 Lorsque les adresses de courrier électronique sont liées à un fournisseur d'accès Internet, le problème se pose du suivi de la correspondance lorsqu'on quitte ce fournisseur et qu'il n'en permet pas le maintien, l’employeur ne peut dès lors sans violation de cette liberté fondamentale prendre connaissance des messages personnels émis par le salarié et reçus par lui grâce à un outil informatique mis à sa disposition pour son travail et ceci même au cas où l’employeur aurait interdit une utilisation non professionnelle de l’ordinateur.
 
-Une messagerie électronique publique ne garantit pas l'acheminement du courriel à bon port. Un message peut être perdu, ou retardé. Nous pouvons également rencontrer le problème du spam dans cet e-mail dans cette messagerie.
+Une messagerie électronique publique ne garantit pas l'acheminement du courriel à bon port. Un message peut être perdu, ou retardé. Nous pouvons également rencontrer le problème du spam dans cette messagerie.
 
 En milieu professionnel, la multiplication chaotique des courriels due à un usage inapproprié ou dépassé de la messagerie peut amener les organisations à se poser la question de passer à des méthodes de travail collaboratif. Selon l'étude « Solutions de collaborations d'entreprises » la messagerie d’entreprise figure, avec l’agenda partagé et le partage de fichiers, parmi les solutions de collaboration privilégiées.
 
